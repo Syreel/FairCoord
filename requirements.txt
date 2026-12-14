@@ -1,0 +1,17 @@
+# Analysis environment (stages 2-4, classification fairness, figures), Python 3.10.
+# torch is not listed: install the build for your CUDA version first, for example
+#   pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118
+# accelerate (Trainer) and pyarrow (parquet files) are not imported directly but are needed at run time.
+# Stage 1 runs in the environment of CoordGalaxy (coordgalaxy/environment_root.yml).
+accelerate==1.14.0
+matplotlib==3.10.9
+networkx==3.4.2
+nltk==3.10.4
+numba==0.68.1
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==25.0.1
+scikit-learn==1.7.2
+scipy==1.15.3
+shap==0.49.1
+transformers==5.15.1

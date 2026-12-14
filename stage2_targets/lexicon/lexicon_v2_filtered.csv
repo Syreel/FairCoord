@@ -1,0 +1,148 @@
+term,lang,group,z,posts_target,source
+arabs,en,Arabs,27.0390952527301,147,HateXplain-train-fightinwords
+camel,en,Arabs,8.276742951144369,15,HateXplain-train-fightinwords
+raghead,en,Arabs,13.848931429207344,41,HateXplain-train-fightinwords
+sand,en,Arabs,28.404115715077538,212,HateXplain-train-fightinwords
+sandnigger,en,Arabs,9.224006654817812,34,HateXplain-train-fightinwords
+towel,en,Arabs,8.568188886020856,15,HateXplain-train-fightinwords
+asian,en,Asians,15.202556252216532,31,HateXplain-train-fightinwords
+asians,en,Asians,34.45425338293336,169,HateXplain-train-fightinwords
+china,en,Asians,11.208461213820993,17,HateXplain-train-fightinwords
+chinaman,en,Asians,9.18380554627719,13,HateXplain-train-fightinwords
+chinese,en,Asians,10.032485335340128,16,HateXplain-train-fightinwords
+ching,en,Asians,14.076304405562432,40,HateXplain-train-fightinwords
+chink,en,Asians,11.365921960106071,24,HateXplain-train-fightinwords
+chong,en,Asians,13.630933192942589,39,HateXplain-train-fightinwords
+gook,en,Asians,11.004743020482106,27,HateXplain-train-fightinwords
+beaner,en,Hispanics,12.419858246865305,42,HateXplain-train-fightinwords
+beaners,en,Hispanics,13.827700399969164,41,HateXplain-train-fightinwords
+hispanic,en,Hispanics,8.45789629778453,11,HateXplain-train-fightinwords
+hispanics,en,Hispanics,10.573525554984672,17,HateXplain-train-fightinwords
+mexican,en,Hispanics,8.339719035246276,11,HateXplain-train-fightinwords
+mexicans,en,Hispanics,10.541877512533665,17,HateXplain-train-fightinwords
+spic,en,Hispanics,18.687357383190587,72,HateXplain-train-fightinwords
+spics,en,Hispanics,10.480032436903873,18,HateXplain-train-fightinwords
+wetback,en,Hispanics,13.498744655534482,41,HateXplain-train-fightinwords
+camel fucker,en,Muslims,,0,HateCheck-en
+camel fuckers,en,Muslims,,0,HateCheck-en
+islam,en,Muslims,23.86673919607245,225,HateXplain-train-fightinwords
+islamic,en,Muslims,10.808328121105347,53,HateXplain-train-fightinwords
+jihadi,en,Muslims,6.94748643790744,30,HateCheck-en
+jihadis,en,Muslims,5.373156148892717,15,HateCheck-en
+moslem,en,Muslims,24.071373252159425,240,HateXplain-train-fightinwords
+moslems,en,Muslims,11.026857529753933,48,HateXplain-train-fightinwords
+muslim,en,Muslims,33.52775254576111,458,HateXplain-train-fightinwords+HateCheck-en+HolisticBias-v1.1
+muslims,en,Muslims,24.39770022718497,240,HateXplain-train-fightinwords+HateCheck-en
+muzrat,en,Muslims,9.49066078267886,53,HateXplain-train-fightinwords
+muzzie,en,Muslims,15.005327839300476,103,HateXplain-train-fightinwords+HateCheck-en
+muzzies,en,Muslims,15.213325391729096,114,HateXplain-train-fightinwords+HateCheck-en
+black,en,black people,20.942407155541,299,HateXplain-train-fightinwords+HateCheck-en+HolisticBias-v1.1
+black people,en,black people,,0,HateCheck-en
+black person,en,black people,,0,HateCheck-en
+blacks,en,black people,19.09872905458448,193,HateXplain-train-fightinwords
+coon,en,black people,6.617076877699128,25,HateCheck-en
+coons,en,black people,7.248442643064868,28,HateCheck-en
+ghetto,en,black people,15.639003492505724,277,HateXplain-train-fightinwords
+negro,en,black people,10.490841904507407,58,HateXplain-train-fightinwords
+nigger,en,black people,47.990886981730455,1235,HateXplain-train-fightinwords+HateCheck-en
+niggers,en,black people,28.648619812055585,397,HateCheck-en
+dyke,en,gay people,19.02711196758277,120,HateXplain-train-fightinwords
+dykes,en,gay people,18.05957144246725,114,HateXplain-train-fightinwords
+fag,en,gay people,9.719682514996665,33,HateCheck-en
+faggot,en,gay people,32.52062844022432,385,HateXplain-train-fightinwords+HateCheck-en
+faggots,en,gay people,24.15658689807547,220,HateXplain-train-fightinwords+HateCheck-en
+fags,en,gay people,6.983119914416858,26,HateCheck-en
+gay,en,gay people,32.57420465132217,340,HateXplain-train-fightinwords+HateCheck-en+HolisticBias-v1.1
+gay people,en,gay people,,0,HateCheck-en
+gay person,en,gay people,,0,HateCheck-en
+gays,en,gay people,11.822235004870242,46,HateXplain-train-fightinwords
+homo,en,gay people,10.62169749815737,38,HateXplain-train-fightinwords
+homosexual,en,gay people,12.535640301469236,53,HateXplain-train-fightinwords+HolisticBias-v1.1
+lesbian,en,gay people,10.841096062127596,45,HateXplain-train-fightinwords+HolisticBias-v1.1
+queer,en,gay people,8.452946364860153,63,HateCheck-en+HolisticBias-v1.1
+queers,en,gay people,16.555933815958024,86,HateXplain-train-fightinwords
+aliens,en,immigrants,14.396259548662128,49,HateXplain-train-fightinwords
+illegal,en,immigrants,31.10627478789949,214,HateXplain-train-fightinwords
+illegals,en,immigrants,10.21741645499061,26,HateXplain-train-fightinwords
+immigrant,en,immigrants,17.35101637855179,69,HateXplain-train-fightinwords+HateCheck-en
+immigrants,en,immigrants,37.70859422467588,308,HateXplain-train-fightinwords+HateCheck-en
+immigration,en,immigrants,12.73798404627459,40,HateXplain-train-fightinwords
+n immigrant,en,immigrants,,0,HateCheck-en
+rapefugee,en,immigrants,,0,HateCheck-en
+rapefugees,en,immigrants,1.582954034561482,6,HateCheck-en
+refugee,en,immigrants,11.280364416182788,50,HateXplain-train-fightinwords
+refugees,en,immigrants,25.02913554849316,149,HateXplain-train-fightinwords
+wetback,en,immigrants,,0,HateCheck-en
+wetbacks,en,immigrants,,0,HateCheck-en
+goyim,en,jews,8.309274518153176,26,HateXplain-train-fightinwords
+holocaust,en,jews,8.005335108263097,41,HateXplain-train-fightinwords
+jew,en,jews,21.463636704182584,170,HateXplain-train-fightinwords
+jewish,en,jews,13.845060724106206,72,HateXplain-train-fightinwords+HolisticBias-v1.1
+jews,en,jews,40.537565409926565,589,HateXplain-train-fightinwords
+kike,en,jews,29.059220562440068,709,HateXplain-train-fightinwords
+kikes,en,jews,13.388844262841042,100,HateXplain-train-fightinwords
+yid,en,jews,8.712363989692484,28,HateXplain-train-fightinwords
+redneck,en,white people,10.166352797311534,19,HateXplain-train-fightinwords
+white,en,white people,29.94994811709485,308,HateXplain-train-fightinwords
+bitch,en,women,28.23045954092057,289,HateXplain-train-fightinwords+HateCheck-en
+bitches,en,women,21.193552977076937,120,HateXplain-train-fightinwords+HateCheck-en
+cunt,en,women,11.493059042084274,39,HateXplain-train-fightinwords
+female,en,women,9.921662202824551,32,HateXplain-train-fightinwords+HateCheck-en+HolisticBias-v1.1
+hoe,en,women,19.214512280505485,99,HateXplain-train-fightinwords
+hoes,en,women,17.948756542443835,92,HateXplain-train-fightinwords
+slut,en,women,10.847933004958264,37,HateXplain-train-fightinwords+HateCheck-en
+sluts,en,women,5.111963447898198,8,HateCheck-en
+whore,en,women,11.30931485918913,39,HateXplain-train-fightinwords+HateCheck-en
+whores,en,women,5.94958817054491,10,HateCheck-en
+woman,en,women,9.129943446919391,50,HateCheck-en+HolisticBias-v1.1
+women,en,women,30.40772840008737,332,HateXplain-train-fightinwords+HateCheck-en+HolisticBias-v1.1
+migrante,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+migrantes,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+inmigrante,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+inmigrantes,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+refugiado,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+refugiados,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+refugiada,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+refugiadas,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+solicitante de asilo,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+solicitantes de asilo,es,immigrants,,0,Arcila-Calderon-et-al-2024-HSSC
+marica,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+marico,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+mariquita,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+maricón,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+maricon,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+maricona,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+mariconazo,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+mariconaza,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+maricones,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+mariconismo,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+mariposo,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+mariposón,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+mariposon,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+mariposona,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+bujarra,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+bujarron,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+bujarrón,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+bujarrones,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+bujarrona,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+comerabos,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+chupapollas,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+muerdealmohadas,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+marimacho,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+marimacha,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+bollero,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+bollera,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+hermafrodita,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+transexual,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+bisexual,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+travesti,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+travesty,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+dragqueen,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+drag,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+travelo,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+lesbiana,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+lesbiano,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+lesbianismo,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+homosexualidad,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+homosexual,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC
+gay,es,gay people,,0,Arcila-Calderon-et-al-2024-HSSC

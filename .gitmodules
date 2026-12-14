@@ -1,0 +1,3 @@
+[submodule "coordgalaxy"]
+	path = coordgalaxy
+	url = https://github.com/lmannocci/CoordGalaxy.git

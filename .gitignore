@@ -1,0 +1,20 @@
+# Data, models, networks and every generated output stay out of the repository (see README): only code,
+# configuration and documentation are versioned. No trailing slash on the folders, so that a symbolic link with
+# one of these names is ignored too.
+/datasets
+/resources
+/networks
+/results
+/figures
+
+# Logs
+*.log
+
+# Byte-compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
